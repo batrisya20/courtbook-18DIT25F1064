@@ -11,18 +11,18 @@
 
 // Three test accounts with hashed passwords.
 return [
-    'admin@test.com' => [
-        'email' => 'admin@test.com',
-        'passwordHash' => password_hash('Admin123!', PASSWORD_DEFAULT)
+    'haikal21@gmail.com' => [
+        'email' => 'haikal21@gmail.com',
+        'passwordHash' => password_hash('Haikal123!', PASSWORD_DEFAULT)
     ],
 
-    'user1@test.com' => [
-        'email' => 'user1@test.com',
-        'passwordHash' => password_hash('User123!', PASSWORD_DEFAULT)
+    'aina22@gmail.com' => [
+        'email' => 'aina22@gmail.com',
+        'passwordHash' => password_hash('Aina123!', PASSWORD_DEFAULT)
     ],
 
-    'user2@test.com' => [
-        'email' => 'user2@test.com',
-        'passwordHash' => password_hash('User456!', PASSWORD_DEFAULT)
+    'danish23@gmail.com' => [
+        'email' => 'danish23@gmail.com',
+        'passwordHash' => password_hash('Danish123!', PASSWORD_DEFAULT)
     ]
 ];

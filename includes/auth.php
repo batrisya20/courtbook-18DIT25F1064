@@ -13,28 +13,29 @@ require_once __DIR__ . '/config.php';
 
 function requireLogin(): void
 {
-    // Redirect users who have not logged in.
+    // Redirect users who are not logged in.
     if (empty($_SESSION['userEmail'])) {
         header('Location: login.php');
         exit;
     }
 
-    // Check for 10 minutes of inactivity.
+    // Get last activity time.
     $lastActivity = $_SESSION['lastActivity'] ?? time();
 
+    // Check session timeout.
     if (time() - $lastActivity >= SESSION_TIMEOUT) {
 
-        // Clear session data.
+        // Clear all session data.
         $_SESSION = [];
 
-        // Regenerate the session ID.
+        // Regenerate session ID to invalidate the old ID.
         session_regenerate_id(true);
 
-        // Redirect to login page with timeout status.
+        // Redirect to login page.
         header('Location: login.php?status=timeout');
         exit;
     }
 
-    // Update the last activity time.
+    // Update last activity.
     $_SESSION['lastActivity'] = time();
 }
