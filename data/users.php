@@ -9,20 +9,19 @@
  * Academic Session: Session II : 2026/2027
  */
 
-// Three test accounts with hashed passwords.
 return [
     'haikal21@gmail.com' => [
         'email' => 'haikal21@gmail.com',
-        'passwordHash' => password_hash('Haikal123!', PASSWORD_DEFAULT)
+        'passwordHash' => '$2y$10$iUg1FLATxT4EsCEEm.GqleG.ibaxUtZt2GmMK8dNgbAR4WNtsEmEq'
     ],
 
     'aina22@gmail.com' => [
         'email' => 'aina22@gmail.com',
-        'passwordHash' => password_hash('Aina123!', PASSWORD_DEFAULT)
+        'passwordHash' => '$2y$10$93z.heCfdcQjrY96ckqwOe0/rR/bTEeecvHtQm47cUNZxrlrOk9VK'
     ],
 
     'danish23@gmail.com' => [
         'email' => 'danish23@gmail.com',
-        'passwordHash' => password_hash('Danish123!', PASSWORD_DEFAULT)
+        'passwordHash' => '$2y$10$URrOAI8hLKdYY7ewdaUfL.J1SPXoeKm2r36MhYlzu/BA9k3wMSWVS'
     ]
 ];

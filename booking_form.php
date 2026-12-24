@@ -38,10 +38,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $errors[] = 'Invalid request. Please refresh and try again.';
     }
 
-    // Validate selected court.
-    if (!isset($courts[$courtId])) {
-        $errors[] = 'Please select a valid court.';
-    }
 
     // Validate booking date.
     $dateObject = DateTimeImmutable::createFromFormat('!Y-m-d', $date);
